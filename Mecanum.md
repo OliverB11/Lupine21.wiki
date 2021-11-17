@@ -3,25 +3,6 @@
 
 
 ```
-package org.firstinspires.ftc.teamcode.Hardware;
-
-import com.qualcomm.robotcore.hardware.DcMotor;
-import com.qualcomm.robotcore.hardware.DcMotorSimple;
-import com.qualcomm.robotcore.util.ElapsedTime;
-
-import static org.firstinspires.ftc.teamcode.Utilities.MathUtils.angleMode.DEGREES;
-import static org.firstinspires.ftc.teamcode.Utilities.MathUtils.closestAngle;
-import static org.firstinspires.ftc.teamcode.Utilities.MathUtils.cos;
-import static org.firstinspires.ftc.teamcode.Utilities.MathUtils.sin;
-import static org.firstinspires.ftc.teamcode.Utilities.OpModeUtils.hardwareMap;
-import static org.firstinspires.ftc.teamcode.Utilities.OpModeUtils.multTelemetry;
-
-import org.firstinspires.ftc.teamcode.Hardware.Sensors.Gyro;
-import org.firstinspires.ftc.teamcode.Utilities.MathUtils;
-import org.firstinspires.ftc.teamcode.Utilities.PID;
-import org.firstinspires.ftc.teamcode.Utilities.Unfixed;
-import org.opencv.core.Point;
-
 public class Mecanum {
 
     private DcMotor fr,fl,br,bl;
