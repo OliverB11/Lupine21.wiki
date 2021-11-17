@@ -42,10 +42,10 @@ Here are the functions for converting between ticks and centimeters:
 
 Here are the functions for converting between ticks and inches:
 
-public static double convertInches2Ticks(double ticks){
-        return (ticks - 4.38) / 0.0207; // Calculated using desmos
+    public static double convertInches2Ticks(double ticks){
+        return (ticks - 4.38) / 0.0207;
     }
 
     public static double convertTicks2Inches(double inches){
-        return (0.0207 * inches) + 4.38; // Calculated using desmos
+        return (0.0207 * inches) + 4.38;
     }
