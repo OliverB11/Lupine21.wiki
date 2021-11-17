@@ -1,10 +1,5 @@
 **Here is the code for a Ring Buffer**
 ```
-package org.firstinspires.ftc.teamcode.Utilities;
-
-import java.util.ArrayList;
-import java.util.List;
-
 public class RingBuffer <T> {
 
     protected List<T> list;
