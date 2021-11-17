@@ -1,12 +1,6 @@
 **Here is the code for a Gyro Class**
 
 ```
-package org.firstinspires.ftc.teamcode.Hardware.Sensors;
-
-
-import org.firstinspires.ftc.teamcode.Utilities.MathUtils;
-import org.firstinspires.ftc.teamcode.Utilities.RingBuffer;
-
 public class Gyro {
 
     public IMU imu;
