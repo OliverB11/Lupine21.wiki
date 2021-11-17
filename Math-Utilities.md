@@ -3,6 +3,7 @@
 Here is the function for shifting a stick input to make it driver oriented:
 
 ``
+
     public static Point shift(Point p, double shiftAngle){
         double rawX = p.x;
         double rawY = p.y;
@@ -14,6 +15,7 @@ Here is the function for shifting a stick input to make it driver oriented:
 Here is the function for exponentifying things with the absolute value or something:
 
 ``
+
     public static double pow(double value, double exponent) {
         if(value == 0) return 0;
         else return Math.pow(abs(value), exponent) * (value / abs(value));
@@ -23,6 +25,7 @@ Here is the function for exponentifying things with the absolute value or someth
 Here are the functions for converting between ticks and centimeters:
 
 ``
+
     public static double centimeters2Ticks(double c){
         return (0.118 * Math.pow(c, 2)) + (3.66 * c) + 7;
     }
@@ -39,4 +42,14 @@ Here are the functions for converting between ticks and centimeters:
     }
 ``
 
-Here are the functions for converting between
+Here are the functions for converting between ticks and inches:
+
+``
+public static double convertInches2Ticks(double ticks){
+        return (ticks - 4.38) / 0.0207; // Calculated using desmos
+    }
+
+    public static double convertTicks2Inches(double inches){
+        return (0.0207 * inches) + 4.38; // Calculated using desmos
+    }
+``
