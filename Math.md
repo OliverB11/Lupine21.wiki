@@ -1,4 +1,4 @@
-**Here are some functions you can use**
+**Here are some math functions you can use**
 
 Here is the function for shifting a stick input to make it driver oriented:
 
