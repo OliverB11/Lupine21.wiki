@@ -32,7 +32,7 @@ Check to see if you call a variable that has not been assigned to a value
 
 Click the elephant button in the top right of Android Studio
 
-**Unknown host 'repo.maven.apache.org: nodename nor servname provided, or not known'. You may need to adjust the proxy settings in Gradle.**
+**Unknown host 'repo.maven.apache.org: nodename nor servname provided, or not known'. You may need to adjust the proxy settings in Gradle Error**
 
 I don't know
 
