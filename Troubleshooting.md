@@ -1,4 +1,4 @@
-# Auto
+## Auto
 
 **Robot spins around in circles instead of following directions**
 
@@ -8,7 +8,7 @@ Check axesOrder under IMU class in getAngle() method
 
 idk
 
-# TeleOp
+## TeleOp
 
 **Driver Oriented Steering is wonky**
 
@@ -18,9 +18,17 @@ Check axesOrder under IMU class in getAngle() method
 
 I have no idea
 
-# Other
+## Other
 
 **Robot spins in a circle when turned on**
 
-In the gyro class set rawAngle()'s return statement to IMU.getAngle() +/- whatever the degree of the turn is.
+In the gyro class set rawAngle()'s return statement to IMU.getAngle() +/- whatever the degree of the turn is
+
+**NullPointerException**
+
+Check to see if you call a variable that has not been assigned to a value
+
+
+
+
 
