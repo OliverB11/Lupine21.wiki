@@ -18,3 +18,8 @@ Check axesOrder under IMU class in getAngle() method
 
 I have no idea
 
+# Other
+
+### Robot spins in a circle when turned on
+In the gyro class set rawAngle()'s return statement to IMU.getAngle() +/- whatever the degree of the turn is.
+
