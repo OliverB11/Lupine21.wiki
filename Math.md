@@ -49,3 +49,13 @@ Here are the functions for converting between ticks and inches:
     public static double convertTicks2Inches(double inches){
         return (0.0207 * inches) + 4.38;
     }
+
+Here is a function for finding the closest angle to the one you are at:
+
+``
+    public static double closestAngle(double targetAngle, double currentAngle) {
+        double simpleTargetDelta = floorMod(Math.round((360 - targetAngle) + currentAngle), 360);
+        double alternateTargetDelta = -1 * (360 - simpleTargetDelta);
+        return StrictMath.abs(simpleTargetDelta) <= StrictMath.abs(alternateTargetDelta) ? currentAngle - simpleTargetDelta : currentAngle - alternateTargetDelta;
+    }
+``
