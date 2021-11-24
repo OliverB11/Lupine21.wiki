@@ -24,7 +24,7 @@ I have no idea
 
 In the gyro class set rawAngle()'s return statement to IMU.getAngle() +/- whatever the degree of the turn is
 
-**NullPointerException**
+**NullPointerException Error**
 
 Check to see if you call a variable that has not been assigned to a value
 
