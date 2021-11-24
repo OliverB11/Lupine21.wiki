@@ -28,6 +28,10 @@ In the gyro class set rawAngle()'s return statement to IMU.getAngle() +/- whatev
 
 Check to see if you call a variable that has not been assigned to a value
 
+**Any error when compiling regarding gradle**
+
+Click the elephant button in the top right of Android Studio
+
 
 
 
