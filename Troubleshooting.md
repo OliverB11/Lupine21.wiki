@@ -36,6 +36,10 @@ Click the elephant button in the top right of Android Studio
 
 I don't know
 
+**`Could not resolve all files for configuration ':FtcDashboard:detachedConfiguration3'` Error**
+
+No idea
+
 
 
 
