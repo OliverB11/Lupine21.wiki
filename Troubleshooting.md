@@ -36,7 +36,7 @@ Click the elephant button in the top right of Android Studio
 
 I don't know
 
-`Could not resolve all files for configuration ':FtcDashboard:detachedConfiguration3'` **Error**
+**`Could not resolve all files for configuration ':FtcDashboard:detachedConfiguration3'` Error**
 
 In the build.gradle file change node version to the most recent version and add the line `distBaseUrl = "https://nodejs.org/dist"`
 
