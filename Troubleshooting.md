@@ -10,6 +10,10 @@ idk
 
 ## TeleOp
 
+**Driver oriented steering causes robot to drive regularly when facing forward but inverted when facing to the side**
+
+Change the gyro rawAngle()'s output to 360 - getAngle()
+
 **Driver Oriented Steering is wonky**
 
 Check axesOrder under IMU class in getAngle() method
@@ -39,6 +43,8 @@ I don't know
 **`Could not resolve all files for configuration ':FtcDashboard:detachedConfiguration3'` Error**
 
 In the build.gradle file change node version to the most recent version and add the line `distBaseUrl = "https://nodejs.org/dist"`
+
+
 
 
 
