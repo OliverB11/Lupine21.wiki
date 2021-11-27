@@ -52,7 +52,7 @@ In the build.gradle file change node version to the most recent version and add 
      You can try some of the following options:
        - changing the IDE settings.
        - changing the JAVA_HOME environment variable.
-       - changing `org.gradle.java.home` in `gradle.properties`.`**
+       - changing `org.gradle.java.home` in `gradle.properties`.
 
 Unsure as to what causes it or how to fix it
 
