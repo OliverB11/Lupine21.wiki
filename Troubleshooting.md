@@ -10,6 +10,8 @@ idk
 
 ## TeleOp
 
+** `IndexOutOfBoundsException` Error**
+
 **Driver oriented steering causes robot to drive regularly when facing forward but inverted when facing to the side**
 
 Change the gyro rawAngle()'s output to 360 - getAngle()
