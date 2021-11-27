@@ -46,7 +46,7 @@ In the build.gradle file change node version to the most recent version and add 
 
 
 
-**`A problem occurred evaluating project ':FtcDashboard'.
+**`A problem occurred evaluating project ':FtcDashboard'.`**
 > Failed to apply plugin 'com.android.internal.library'.
    > Android Gradle plugin requires Java 11 to run. You are currently using Java 1.8.
      You can try some of the following options:
