@@ -24,6 +24,10 @@ Check axesOrder under IMU class in getAngle() method
 
 I have no idea
 
+**Controller commands not doing anything**
+
+Make sure you are using the updateController() method somewhere in your loop for both controllers.
+
 ## Other
 
 **Robot spins in a circle when turned on**
