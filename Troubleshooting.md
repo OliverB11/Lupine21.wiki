@@ -2,11 +2,11 @@
 
 **Robot spins around in circles instead of following directions**
 
-Check axesOrder under IMU class in getAngle() method
+Check axesOrder under IMU class in getAngle() method.
 
 **Robot does not turn, only drives and strafes**
 
-idk
+idk.
 
 ## TeleOp
 
@@ -14,15 +14,15 @@ idk
 
 **Driver oriented steering causes robot to drive regularly when facing forward but inverted when facing to the side**
 
-Change the gyro rawAngle()'s output to 360 - getAngle()
+Change the gyro rawAngle()'s output to 360 - getAngle().
 
 **Driver Oriented Steering is wonky**
 
-Check axesOrder under IMU class in getAngle() method
+Check axesOrder under IMU class in getAngle() method.
 
 **Robot jumps around and switches directions rapidly**
 
-I have no idea
+I have no idea.
 
 **Controller commands not doing anything**
 
@@ -32,32 +32,32 @@ Make sure you are using the updateController() method somewhere in your loop for
 
 **Robot spins in a circle when turned on**
 
-In the gyro class set rawAngle()'s return statement to IMU.getAngle() +/- whatever the degree of the turn is
+In the gyro class set rawAngle()'s return statement to IMU.getAngle() +/- whatever the degree of the turn is.
 
 **`NullPointerException` Error**
 
-Check to see if you call a variable that has not been assigned to a value
+Check to see if you call a variable that has not been assigned to a value.
 
 **Any error when compiling regarding Gradle**
 
-Click the elephant button in the top right of Android Studio
+Click the elephant button in the top right of Android Studio.
 
 **`Unknown host 'repo.maven.apache.org: nodename nor servname provided, or not known'. You may need to adjust the proxy settings in Gradle` Error**
 
-I don't know
+I don't know.
 
 **`Could not resolve all files for configuration ':FtcDashboard:detachedConfiguration3'` Error**
 
-In the build.gradle file change node version to the most recent version and add the line `distBaseUrl = "https://nodejs.org/dist"`
-
+In the build.gradle file change node version to the most recent version and add the line `distBaseUrl = "https://nodejs.org/dist"`.
 
 
 **`A problem occurred evaluating project ':FtcDashboard'.` Error**
 
 Unsure as to what causes it or how to fix it
 
+**`This version of the Android Studio plugin for IntelliJ IDEA (or Android Studio) cannot open this project please retry with version 2020.3.1 or newer` Error**
 
-
+Delete and Redownload Android Studio.
 
 
 
