@@ -10,6 +10,12 @@ idk.
 
 ## TeleOp
 
+**Robot does not follow controller, instead drives as though it were an auto**
+
+Make sure you're not accidentally running an auto.
+
+
+
 **`IndexOutOfBoundsException` Error**
 
 **Driver oriented steering causes robot to drive regularly when facing forward but inverted when facing to the side**
@@ -58,6 +64,11 @@ Unsure as to what causes it or how to fix it
 **`This version of the Android Studio plugin for IntelliJ IDEA (or Android Studio) cannot open this project please retry with version 2020.3.1 or newer` Error**
 
 Delete and Redownload Android Studio.
+
+**When syncing `Deprecated Gradle features were used in this build, making it incompatible with Gradle 8.0.
+Use '--warning-mode all' to show the individual deprecation warnings.` appears**
+
+IDK
 
 
 
