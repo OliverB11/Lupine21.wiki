@@ -23,7 +23,7 @@ public class BaseTeleOp extends OpMode {
         power = 0.6;
         robot = new Mecanum();
         controller = new Controller(gamepad1);
-        
+
 
 
         multTelemetry.addData("Status", "Initialized");
@@ -81,6 +81,8 @@ public class BaseTeleOp extends OpMode {
         if(!(controller.rightStick().x == 0)){
             rotation = controller.rightStick().x;
             wasTurning = true;
+        }else if(wasTurning && robot.gyro.rateOfChange() < 4){
+            rotation = controller.rightStick().x;
         }else{
             if(wasTurning){
                 setPoint = robot.gyro.rawAngle();
@@ -88,6 +90,9 @@ public class BaseTeleOp extends OpMode {
             }
             rotation = correction;
         }
+        multTelemetry.addData("wasTurning", wasTurning);
+        multTelemetry.addData("rotatiion", rotation);
+        multTelemetry.addData("pidresult", correction);
 
         // Speed Control
         if (controller.RTrigger.press()) {
@@ -95,7 +100,7 @@ public class BaseTeleOp extends OpMode {
         } else {
             power = 0.4;
         }
-        
+
 
         //Movement control
         double drive = -MathUtils.shift(controller.leftStick(), robot.gyro.rawAngle()).y;
