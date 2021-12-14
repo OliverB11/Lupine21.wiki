@@ -38,6 +38,7 @@ public class Controller {
         private boolean LastPressed = false;
         private boolean Toggle = false;
         private boolean IsTapped = false;
+        private boolean released = false;
         float value = 0;
 
         public void Update(boolean _button){
@@ -53,6 +54,7 @@ public class Controller {
                 Toggle = !Toggle;
             }
             LastPressed = IsPressed;
+
         }
 
         public void Update(float inputFloat){
@@ -103,7 +105,5 @@ public class Controller {
     public Point rightStick(){
         return new Point(-gamepad.right_stick_x,-gamepad.right_stick_y);
     }
-
-}
 
 ```
