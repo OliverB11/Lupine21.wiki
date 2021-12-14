@@ -52,7 +52,7 @@ public class Gyro {
     public void reset() { datum = imu.getAngle(); }
 
     public double rawAngle() {
-        return rawAngle;
+        return 360 - rawAngle;
     }
 
     public double IMUAngle() {
@@ -83,5 +83,6 @@ public class Gyro {
 
 }
 ```
+
 
 If the Control Hub is not flat, go to the IMU class, and change where it says axesOrder
