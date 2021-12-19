@@ -35,7 +35,12 @@ I have no idea.
 Make sure you are using the updateController() method somewhere in your loop for both controllers.
 
 **PID causes robot to just spin in circles**
+
 Negativeify PID values
+
+**Robot occasionally spins in a wide circle and no controller input registers**
+
+Make sure USB attachments are firmly plugged in
 
 ## Other
 
