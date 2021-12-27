@@ -78,5 +78,16 @@ Use '--warning-mode all' to show the individual deprecation warnings.` appears**
 
 IDK
 
+**`IllegalArgumentException - Unable to find a hardware device` Error**
+
+Check configuration to make sure the device in question is configured correctly.
+See Control Hub does not detect Expansion Hub
+
+**Control Hub does not detect Expansion Hub**
+
+Check RS485 Cables (Blue and white things that connect the Control hub and the Expansion hub)
+
+
+
 
 
