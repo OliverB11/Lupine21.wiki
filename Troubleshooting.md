@@ -15,14 +15,17 @@ idk.
 Make sure you're not accidentally running an auto.
 
 
+**`IndexOutOfBoundsException` Error*
 
-**`IndexOutOfBoundsException` Error**
+IDK
 
 **Driver oriented steering causes robot to drive regularly when facing forward but inverted when facing to the side**
 
 Change the gyro rawAngle()'s output to 360 - getAngle().
 
 **Driver Oriented Steering is wonky**
+
+Make sure you update gyro
 
 Check axesOrder under IMU class in getAngle() method.
 
