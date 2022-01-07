@@ -15,7 +15,7 @@ idk.
 Make sure you're not accidentally running an auto.
 
 
-**`IndexOutOfBoundsException` Error*
+**`IndexOutOfBoundsException` Error**
 
 IDK
 
