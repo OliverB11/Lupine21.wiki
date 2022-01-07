@@ -90,7 +90,6 @@ See Control Hub does not detect Expansion Hub
 
 Check RS485 Cables (Blue and white things that connect the Control hub and the Expansion hub)
 
-**Android Studio ADB Wi-Fi loading line stays gray, or goes back to Connect after being pressed**
 
 **ADB is being stupid**
 
