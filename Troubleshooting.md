@@ -6,7 +6,7 @@ Check axesOrder under IMU class in getAngle() method.
 
 **Robot does not turn, only drives and strafes**
 
-idk.
+Update gyro in your turn loop
 
 ## TeleOp
 
