@@ -10,6 +10,14 @@ Update gyro in your turn loop
 
 ## TeleOp
 
+**PID is nonexistant turning one way**
+
+rateOfChange needs to be absolute valued
+
+**PID turns and then waits and then PID activates**
+
+Change rate of change number to lower
+
 **Robot does not follow controller, instead drives as though it were an auto**
 
 Make sure you're not accidentally running an auto.
@@ -97,6 +105,20 @@ If it's the first time you've done this since New Years, DM Collin or Oliver bec
 
 **Anything with the gyro being weird**
 Make sure you have gyro.update in loop
+
+## Collin's guide to troubleshooting
+
+**Step 1**
+
+Check Wires
+
+**Step 2**
+
+Update Statements
+
+**Step 3**
+
+Inverse Everything
 
 
 
