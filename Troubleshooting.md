@@ -8,6 +8,8 @@ Check axesOrder under IMU class in getAngle() method.
 
 Update gyro in your turn loop
 
+**One line of Auto doesn't run**
+
 ## TeleOp
 
 **PID is nonexistant turning one way**
@@ -117,6 +119,10 @@ Check Wires
 Update Statements
 
 **Step 3**
+
+Add Telemetry
+
+**Step 4**
 
 Inverse Everything
 
