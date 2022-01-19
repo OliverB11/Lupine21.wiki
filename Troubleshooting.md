@@ -10,6 +10,12 @@ Update gyro in your turn loop
 
 **One line of Auto doesn't run**
 
+Check Margin of Error in Strafe()
+
+**Auto pauses when power changes**
+
+
+
 ## TeleOp
 
 **PID is nonexistant turning one way**
