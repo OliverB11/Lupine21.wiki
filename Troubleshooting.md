@@ -15,7 +15,7 @@ Check Margin of Error in Strafe()
 **Auto pauses randomly**
 
 
-**Weird Turn at the end of strafe commands**
+**Weird turn at the end of strafe commands**
 
 
 
