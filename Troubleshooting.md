@@ -12,7 +12,10 @@ Update gyro in your turn loop
 
 Check Margin of Error in Strafe()
 
-**Auto pauses when power changes**
+**Auto pauses randomly**
+
+
+**Weird Turn at the end of strafe commands**
 
 
 
