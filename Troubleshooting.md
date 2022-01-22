@@ -117,7 +117,11 @@ If it's the first time you've done this since New Years, DM Collin or Oliver bec
 **Anything with the gyro being weird**
 Make sure you have gyro.update in loop
 
-**Control Hub disconnects and light goes blue**
+**Control Hub frequently disconnects and light goes blue**
+
+Add or check grounding strap
+
+
 
 ## Collin's guide to troubleshooting
 
