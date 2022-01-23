@@ -1,41 +1,36 @@
 **Here is the base code for Autonomous Period:**
 
 ```
-@Autonomous(name="RedLinearAutoFront", group="Autonomous Linear Opmode")
-public class BaseLinearAuto extends LinearOpMode {
-    // Declare OpMode members.
+@Autonomous(name="BaseAuto", group="Autonomous Linear Opmode")
+public class BaseAuto extends LinearOpMode {
+    // Declare Things.
     private ElapsedTime time = new ElapsedTime();
     Mecanum robot;
-    PID pid;
 
-
+//Code to run when the driver hits INIT
     public void initialize(){
         setOpMode(this);
+
+        //This should depend on if this is a red or blue auto
         Side.red = true;
         Side.blue = false;
-        pid = new PID(Unfixed.proportionalWeight, Unfixed.integralWeight, Unfixed.integralWeight);
+
+        //Initialize Things
+        robot = new Mecanum();
         ElapsedTime time = new ElapsedTime();
-
-
-        multTelemetry.addData("Status", "Initalized");
-        multTelemetry.update();
     }
+
+
 
     @RequiresApi(api = Build.VERSION_CODES.N)
     @Override
     public void runOpMode(){
+
         initialize();
-        
-        multTelemetry.addLine("Waiting for start");
-        multTelemetry.update();
         waitForStart();
 
-
+//Code to run when the driver hits start
         if (opModeIsActive()){
-
-/*
-                YOUR CODE HERE
- */
 
 
         }
