@@ -1,4 +1,4 @@
-**Here is the code for a basic servo subsystem, here we are calling it an arm**
+**Here is the code for a basic servo subsystem, here we are calling it an arm:**
 
 ```
 public class ScoringMechanism {
