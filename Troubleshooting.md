@@ -90,7 +90,6 @@ Go online and build code then connect to robot and install
 
 In the build.gradle file change node version to the most recent version and add the line `distBaseUrl = "https://nodejs.org/dist"`.
 
-
 **`A problem occurred evaluating project ':FtcDashboard'.` Error**
 
 Unsure as to what causes it or how to fix it
@@ -116,16 +115,10 @@ Check RS485 Cables (Blue and white things that connect the Control hub and the E
 
 **ADB is being stupid**
 
-If it's the first time you've done this since New Years, DM Collin or Oliver because that's crazy, if it isn't - or if it is - restart the computer or hit the red x in the top left of the window, click on your project, and keep doing this until the bar at the top says no devices rather than being gray and saying something else that I forget.
+If it's the first time you've done this since New Years, DM Collin or Oliver because that's crazy, if it isn't - or if it is - restart the computer or hit the red x in the top left of the window, click on your project, and keep doing this until the bar at the top says no devices rather than being gray and saying loading devices.
 
 **Anything with the gyro being weird**
 Make sure you have gyro.update in loop
-
-**Control Hub frequently disconnects and light goes blinking blue**
-
-Add or check grounding strap
-
-
 
 ## Collin's guide to troubleshooting
 
