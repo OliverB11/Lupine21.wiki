@@ -64,6 +64,10 @@ Negativeify PID values
 
 Make sure USB attachments are firmly plugged in
 
+**Robot disconnects from phone, gets more frequent the longer it runs**
+
+Check to make sure you don't have unnecessary sensors, especially the camera running, this could cause a memory leak
+
 ## Other
 
 **Robot spins in a circle when turned on**
@@ -80,7 +84,7 @@ Click the elephant button in the top right of Android Studio.
 
 **`Unknown host 'repo.maven.apache.org: nodename nor servname provided, or not known'. You may need to adjust the proxy settings in Gradle` Error**
 
-I don't know.
+Go online and build code then connect to robot and install
 
 **`Could not resolve all files for configuration ':FtcDashboard:detachedConfiguration3'` Error**
 
@@ -112,7 +116,7 @@ Check RS485 Cables (Blue and white things that connect the Control hub and the E
 
 **ADB is being stupid**
 
-If it's the first time you've done this since New Years, DM Collin or Oliver because that's crazy, if it isn't - or if it is - restart the computer.
+If it's the first time you've done this since New Years, DM Collin or Oliver because that's crazy, if it isn't - or if it is - restart the computer or hit the red x in the top left of the window, click on your project, and keep doing this until the bar at the top says no devices rather than being gray and saying something else that I forget.
 
 **Anything with the gyro being weird**
 Make sure you have gyro.update in loop
