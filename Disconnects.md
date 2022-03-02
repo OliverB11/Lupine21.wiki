@@ -21,6 +21,10 @@ Swapped wall runner wheels - Disconnects Continue
 **Mar 2**
 
 Removed all I2C Sensors from code - Disconnects Continue
+
 Unplugged all I2C Sensors - Disconnects Continue
+
 Added Anti-Static Spray - Disconnects Continue
+
+
 
