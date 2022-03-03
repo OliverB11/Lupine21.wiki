@@ -16,15 +16,18 @@ Disconnects come back
 
 **Mar 1**
 
-Swapped wall runner wheels - Disconnects Continue
+Swapped wall runner wheels - Disconnects Continue - not running auto
 
 **Mar 2**
 
-Removed all I2C Sensors from code - Disconnects Continue
+Removed all I2C Sensors from code - Disconnects Continue - not running auto
 
-Unplugged all I2C Sensors - Disconnects Continue
+Unplugged all I2C Sensors - Disconnects Continue - not running auto
 
-Added Anti-Static Spray - Disconnects Continue
+Added Anti-Static Spray - Disconnects Continue - not running auto
 
+**Mar 3**
 
+Added grounding plates - Disconnects Continue - not running auto
+Closed camera at the start of TeleOp
 
