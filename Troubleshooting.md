@@ -124,6 +124,10 @@ Make sure you have gyro.update in loop
 
 Sync and update gradle
 
+**Color Sensor counts up only for a period of time**
+
+I don't know
+
 ## Collin's guide to troubleshooting
 
 **Step 1**
