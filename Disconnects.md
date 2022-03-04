@@ -29,5 +29,10 @@ Added Anti-Static Spray - Disconnects Continue - not running auto
 **Mar 3**
 
 Added grounding plates - Disconnects Continue - not running auto
-Closed camera at the start of TeleOp
+Closed camera at the start of TeleOp - Caused Error - not running auto
+Closed camera immediately after being used during auto
+Swapped camera - Disconnects not immediately apparent on red - ran auto
+
+
+
 
